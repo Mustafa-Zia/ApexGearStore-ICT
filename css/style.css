@@ -1,0 +1,191 @@
+/* Element Selectors */
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0f172a;
+    color: #f8fafc;
+    padding: 28px 20px;
+    text-align: center;
+    border-bottom: 4px solid #ea580c;
+}
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1.5px;
+    color: #ffffff;
+}
+
+header p {
+    margin: 8px 0 0 0;
+    color: #cbd5e1;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    background-color: #1e293b;
+    padding: 14px 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #f1f5f9;
+    text-decoration: none;
+    margin: 0 14px;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 0.4px;
+}
+
+nav a:hover {
+    background-color: #ea580c;
+    color: #ffffff;
+}
+
+section {
+    padding: 35px;
+    max-width: 920px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #0f172a;
+    border-bottom: 2px solid #ea580c;
+    padding-bottom: 10px;
+    margin-top: 0;
+    margin-bottom: 24px;
+    font-size: 26px;
+}
+
+h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #0f172a;
+    margin-top: 14px;
+    margin-bottom: 8px;
+    font-size: 21px;
+}
+
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 22px;
+    margin-top: 45px;
+    border-top: 4px solid #ea580c;
+    font-size: 14px;
+}
+
+/* ID Selector */
+#banner {
+    background-color: #1e293b;
+    color: #ffffff;
+    text-align: center;
+    padding: 55px 20px;
+    border-bottom: 1px solid #334155;
+}
+
+#banner h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #ffffff;
+    border: none;
+    font-size: 32px;
+    margin-bottom: 10px;
+    padding-bottom: 0;
+}
+
+#banner p {
+    font-size: 17px;
+    color: #cbd5e1;
+    margin-bottom: 22px;
+}
+
+/* Class Selectors */
+.product-box {
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #0f172a;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 26px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.product-box img {
+    width: 300px;
+    height: 220px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 10px;
+    border: 1px solid #f1f5f9;
+    border-radius: 6px;
+}
+
+.price {
+    color: #0d9488;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ea580c;
+    color: #ffffff;
+    padding: 11px 24px;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+}
+
+.btn:hover {
+    background-color: #c2410c;
+}
+
+.highlight-card {
+    background-color: #f8fafc;
+    border-left: 4px solid #0d9488;
+    border-top: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 16px 20px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+}
+
+input, textarea {
+    width: 96%;
+    padding: 11px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 15px;
+    background-color: #f8fafc;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #ea580c;
+    background-color: #ffffff;
+}
